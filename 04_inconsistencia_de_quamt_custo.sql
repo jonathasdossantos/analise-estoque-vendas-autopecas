@@ -1,0 +1,9 @@
+SELECT COD_ITEM,
+        NOME_ITEM,
+        QTD_ATUAL,
+        QT_DISPONIVEL
+
+FROM estoque_atual
+
+WHERE QTD_ATUAL < 0
+OR QT_DISPONIVEL < 0 
